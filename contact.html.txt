@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Контакти</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+    <h1>Контакти</h1>
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="courses.html">Курси</a>
+        <a href="teachers.html">Викладачі</a>
+        <a href="contact.html">Контакти</a>
+    </nav>
+
+</header>
+
+<main class="contact">
+
+    <h2>Зв'яжіться з нами</h2>
+
+    <p>Email: onlinecourses@gmail.com</p>
+
+    <p>Телефон: +380 99 123 45 67</p>
+
+    <h3>Калькулятор вартості курсів</h3>
+
+    <input type="number"
+    id="lessons"
+    placeholder="Кількість уроків">
+
+    <button onclick="calculatePrice()">
+        Порахувати
+    </button>
+
+    <p id="result"></p>
+
+</main>
+
+<footer>
+    <p>© 2026 Online Courses</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

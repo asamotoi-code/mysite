@@ -1,0 +1,17 @@
+function showMessage(){
+
+    alert("Ласкаво просимо до Online Courses!");
+
+}
+
+function calculatePrice(){
+
+    let lessons =
+    document.getElementById("lessons").value;
+
+    let total = lessons * 200;
+
+    document.getElementById("result").innerHTML =
+    "Загальна вартість: " + total + " грн";
+
+}

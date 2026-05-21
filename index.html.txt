@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Courses</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Online Courses</h1>
+
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="courses.html">Курси</a>
+        <a href="teachers.html">Викладачі</a>
+        <a href="contact.html">Контакти</a>
+    </nav>
+</header>
+
+<main class="hero">
+
+    <h2>Навчайся онлайн легко!</h2>
+
+    <p>
+        Вивчай англійську, математику,
+        програмування та інші предмети.
+    </p>
+
+    <button onclick="showMessage()">
+        Почати навчання
+    </button>
+
+</main>
+
+<footer>
+    <p>© 2026 Online Courses</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
